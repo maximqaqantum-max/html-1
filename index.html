@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Резюме</legend>
+            
+            <div class="form-group">
+                <label>Фамилия</label>
+                <input type="text" name="lastName">
+            </div>
+
+            <div class="form-group">
+                <label>Имя</label>
+                <input type="text" name="firstName">
+            </div>
+
+            <div class="form-group">
+                <label>Отчество</label>
+                <input type="text" name="patronymic">
+            </div>
+
+            <div class="form-group">
+                <label>Дата рождения</label>
+                <input type="text" name="birthDate" placeholder="дд.мм.гггг">
+            </div>
+
+            <div class="form-group">
+                <label>Пол</label>
+                <div>
+                    <label><input type="radio" name="gender" value="male"> Мужской</label>
+                    <label><input type="radio" name="gender" value="female"> Женский</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Телефон</label>
+                <input type="text" name="phone">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="text" name="email">
+            </div>
+
+            <div class="form-group">
+                <label>Адрес проживания</label>
+                <input type="text" name="address">
+            </div>
+
+            <div class="form-group">
+                <label>Образование</label>
+                <select name="education">
+                    <option selected>Среднее</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Место работы</label>
+                <input type="text" name="workplace">
+            </div>
+
+            <div class="form-group">
+                <label>Должность</label>
+                <input type="text" name="position">
+            </div>
+
+            <div class="form-group">
+                <label>Навыки</label>
+                <div>
+                    <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+                    <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+                    <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+                    <label><input type="checkbox" name="skills" value="Python"> Python</label>
+                    <label><input type="checkbox" name="skills" value="SQL"> SQL</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Уровень английского</label>
+                <div>
+                    <label><input type="radio" name="englishLevel" value="A1-A2"> A1-A2</label>
+                    <label><input type="radio" name="englishLevel" value="B1-B2"> B1-B2</label>
+                    <label><input type="radio" name="englishLevel" value="C1-C2"> C1-C2</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Ссылка на портфолио</label>
+                <input type="text" name="portfolio">
+            </div>
+
+            <div class="form-group">
+                <label>Ссылка на LinkedIn</label>
+                <input type="text" name="linkedin">
+            </div>
+
+            <div class="form-group">
+                <label>О себе</label>
+                <textarea name="about"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Фото</label>
+                <div>
+                    <input type="file" name="photo">
+                    <span>Файл не выбран</span>
+                </div>
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit">Отправить</button>
+                <button type="reset">Очистить</button>
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>
